@@ -1,0 +1,5 @@
+n,maintained_seconds,resorted_seconds,time_ratio,maintained_y_comparisons,resorted_y_comparisons,comparison_ratio
+1000,0.003038,0.002939,0.97,8730,44272,5.1
+4000,0.014888,0.013928,0.94,42955,258261,6.0
+16000,0.079748,0.077503,0.97,203816,1423410,7.0
+64000,0.497626,0.455898,0.92,943386,7502802,8.0
