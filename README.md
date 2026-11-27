@@ -23,8 +23,7 @@ return `(None, float('inf'))`, meaning no pair exists.
   `test_divide_conquer.py`, `benchmark_both.py`); verification of the simulation and
   its demonstration.
 - **Member 4 (Jerome Adedze):** the simulation (`simulation.py`), built
-  on the group's implementations; the input-pattern and extension experiments
-  (`benchmark_patterns.py`); assembly of the LaTeX report.
+  on the group's implementations; assembly of the LaTeX report.
 
 
 ## Requirements
